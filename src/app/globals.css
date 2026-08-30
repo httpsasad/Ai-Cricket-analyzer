@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root, .theme-cyber-emerald {
+    --background: #090D16;
+    --foreground: #F1F5F9;
+    --card-bg: #111726;
+    --card-hover: #1A2235;
+    --card-border: #1E293B;
+    --pitch-color: #10B981;
+    --pitch-glow: rgba(16, 185, 129, 0.2);
+    --pitch-dark: #047857;
+    --cricket-red: #EF4444;
+    --cricket-gold: #F59E0B;
+    --cricket-blue: #3B82F6;
+    --cricket-cyan: #06B6D4;
+    --cricket-purple: #8B5CF6;
+  }
+
+  .theme-psl-green {
+    --background: #05180F;
+    --foreground: #F1F5F9;
+    --card-bg: #0B291A;
+    --card-hover: #133D28;
+    --card-border: #185236;
+    --pitch-color: #00FF66;
+    --pitch-glow: rgba(0, 255, 102, 0.25);
+    --pitch-dark: #00B347;
+    --cricket-red: #FF3366;
+    --cricket-gold: #FFC700;
+    --cricket-blue: #00D2FF;
+    --cricket-cyan: #00F0FF;
+    --cricket-purple: #A855F7;
+  }
+
+  .theme-ipl-gold {
+    --background: #140A00;
+    --foreground: #FFF8F0;
+    --card-bg: #241302;
+    --card-hover: #361D04;
+    --card-border: #4D2B09;
+    --pitch-color: #F59E0B;
+    --pitch-glow: rgba(245, 158, 11, 0.25);
+    --pitch-dark: #D97706;
+    --cricket-red: #EF4444;
+    --cricket-gold: #FFD700;
+    --cricket-blue: #3B82F6;
+    --cricket-cyan: #38BDF8;
+    --cricket-purple: #C084FC;
+  }
+
+  .theme-midnight-sapphire {
+    --background: #060D24;
+    --foreground: #F8FAFC;
+    --card-bg: #0D193A;
+    --card-hover: #162757;
+    --card-border: #1E3473;
+    --pitch-color: #38BDF8;
+    --pitch-glow: rgba(56, 189, 248, 0.25);
+    --pitch-dark: #0284C7;
+    --cricket-red: #FF4D4D;
+    --cricket-gold: #FBBF24;
+    --cricket-blue: #60A5FA;
+    --cricket-cyan: #22D3EE;
+    --cricket-purple: #A78BFA;
+  }
+
+  .theme-crimson-red {
+    --background: #180609;
+    --foreground: #FFF5F5;
+    --card-bg: #290B10;
+    --card-hover: #3F121A;
+    --card-border: #571B24;
+    --pitch-color: #F43F5E;
+    --pitch-glow: rgba(244, 63, 94, 0.25);
+    --pitch-dark: #BE123C;
+    --cricket-red: #FF1A40;
+    --cricket-gold: #F59E0B;
+    --cricket-blue: #3B82F6;
+    --cricket-cyan: #06B6D4;
+    --cricket-purple: #E879F9;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+}
+
+/* Custom Scrollbar for sleek dark dashboard */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #090D16;
+}
+::-webkit-scrollbar-thumb {
+  background: #1E293B;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #10B981;
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
