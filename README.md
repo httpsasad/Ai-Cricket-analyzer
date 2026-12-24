@@ -8,6 +8,16 @@
 
 > **CricPulse** is a next-generation, high-performance sports analytics dashboard engineered for live match tracking, tactical 3D fielding analysis, real-time AI win predictability modeling, and comprehensive tournament data visualizations across all cricket formats (Test, ODI, T20).
 
+## Screenshots
+
+> Screens below use the app's built-in demo/mock data (no live API key connected).
+
+![Live dashboard with win predictor (demo/mock data)](screenshots/01-live-dashboard-mock-data.png)
+![Worm graph and Manhattan chart analytics (demo/mock data)](screenshots/02-dashboard-analytics-mock-data.png)
+![3D field and pitch placement radar (demo/mock data)](screenshots/03-3d-field-radar-mock-data.png)
+![Player head-to-head comparison (demo/mock data)](screenshots/04-player-comparison-mock-data.png)
+![Points table with NRR (demo/mock data)](screenshots/05-points-table-mock-data.png)
+
 ---
 
 ## ✨ Key Features
